@@ -1,0 +1,17 @@
+{
+  "short_name": "GuardianPulse",
+  "name": "GuardianPulse - Silent Emergency Detection System",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a0a0a",
+  "theme_color": "#FF3B30",
+  "display": "standalone",
+  "orientation": "portrait"
+}

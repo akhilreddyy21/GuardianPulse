@@ -1,0 +1,10 @@
+{
+  "name": "ideathon",
+  "description": "An AI-powered silent emergency detection system that monitors voice patterns and motion to automatically alert authorities when you cannot call for help.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
